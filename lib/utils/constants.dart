@@ -1,23 +1,24 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color primary = Color(0xFF2196F3);
-  static const Color primaryDark = Color(0xFF1976D2);
-  static const Color secondary = Color(0xFF03DAC6);
-  static const Color error = Color(0xFFB00020);
-  static const Color success = Color(0xFF4CAF50);
-  static const Color warning = Color(0xFFFFC107);
-  static const Color background = Color(0xFFFAFAFA);
-  static const Color surface = Color(0xFFFFFFFF);
-  static const Color textPrimary = Color(0xFF212121);
-  static const Color textSecondary = Color(0xFF757575);
+  // Red Theme - Modern & Professional
+  static const Color primary = Color(0xFFDC3545);           // Vibrant Red
+  static const Color primaryDark = Color(0xFFC82333);       // Dark Red
+  static const Color secondary = Color(0xFFEC407A);         // Pink Accent
+  static const Color error = Color(0xFF8B0000);             // Dark Red for errors
+  static const Color success = Color(0xFF28A745);           // Green (unchanged)
+  static const Color warning = Color(0xFFFFA500);           // Orange (unchanged)
+  static const Color background = Color(0xFFFAF9F8);        // Off-white with warm tone
+  static const Color surface = Color(0xFFFFFFFF);           // Pure white
+  static const Color textPrimary = Color(0xFF1A1A1A);       // Almost black
+  static const Color textSecondary = Color(0xFF6C757D);     // Medium gray
 
-  // Status colors
-  static const Color draftColor = Color(0xFF9E9E9E);
-  static const Color submittedColor = Color(0xFF2196F3);
-  static const Color approvedColor = Color(0xFF4CAF50);
-  static const Color rejectedColor = Color(0xFFB00020);
-  static const Color partiallySettledColor = Color(0xFFFFC107);
+  // Status colors - Red theme compatible
+  static const Color draftColor = Color(0xFF95A5A6);        // Light Gray
+  static const Color submittedColor = Color(0xFFDC3545);    // Red
+  static const Color approvedColor = Color(0xFF28A745);     // Green
+  static const Color rejectedColor = Color(0xFF8B0000);     // Dark Red
+  static const Color partiallySettledColor = Color(0xFFFFA500); // Orange
 }
 
 class AppSpacing {
